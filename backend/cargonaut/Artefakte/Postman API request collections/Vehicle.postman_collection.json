@@ -1,0 +1,158 @@
+{
+	"info": {
+		"_postman_id": "850e75f0-3b99-4e41-aa1b-0e224a113d5f",
+		"name": "Vehicle",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40433249",
+		"_collection_link": "https://interstellar-flare-590571.postman.co/workspace/Cargonaut~2ca9171f-5a48-4665-991e-fde1470c5376/collection/31565237-850e75f0-3b99-4e41-aa1b-0e224a113d5f?action=share&source=collection_link&creator=40433249"
+	},
+	"item": [
+		{
+			"name": "List Vehicles",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzMyMzEwMCwiZXhwIjoxNzM3NDA5NTAwfQ.FhrKIknU37-JJjKoHVFK8eCqp9XF7kT-PhRCmpj3joM",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/vehicle",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"vehicle"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add Vehicle",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzMyMzEwMCwiZXhwIjoxNzM3NDA5NTAwfQ.FhrKIknU37-JJjKoHVFK8eCqp9XF7kT-PhRCmpj3joM",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"brand\": \"Volkswagen\",\r\n  \"model\": \"Golf\",\r\n  \"vehicleWeight\": 1400.5,\r\n  \"area\": 3.2,\r\n  \"maxCargoWeight\": 500.0,\r\n  \"cooling\": false,\r\n  \"maxNumberOfPeople\": 5,\r\n  \"other\": \"Zusätzliche Informationen zum Fahrzeug\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/vehicle",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"vehicle"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Vehicle",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzMyMzEwMCwiZXhwIjoxNzM3NDA5NTAwfQ.FhrKIknU37-JJjKoHVFK8eCqp9XF7kT-PhRCmpj3joM",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "    {\r\n        \"ID\": 1,\r\n        \"brand\": \"Audi\",\r\n        \"model\": \"A5\",\r\n        \"vehicleWeight\": 1400.5,\r\n        \"area\": 3.2,\r\n        \"maxCargoWeight\": 500.0,\r\n        \"cooling\": false,\r\n        \"maxNumberOfPeople\": 5,\r\n        \"other\": \"Das Fahrzeug wurde geupdatet\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/vehicle",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"vehicle"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Vehicle",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzMyMzEwMCwiZXhwIjoxNzM3NDA5NTAwfQ.FhrKIknU37-JJjKoHVFK8eCqp9XF7kT-PhRCmpj3joM",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "    {\r\n        \"ID\": 2,\r\n        \"brand\": \"Volkswagen\",\r\n        \"model\": \"Golf\",\r\n        \"vehicleWeight\": 1400.5,\r\n        \"area\": 3.2,\r\n        \"maxCargoWeight\": 500.0,\r\n        \"cooling\": false,\r\n        \"maxNumberOfPeople\": 5,\r\n        \"other\": \"Zusätzliche Informationen zum Fahrzeug\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/vehicle",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"vehicle"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

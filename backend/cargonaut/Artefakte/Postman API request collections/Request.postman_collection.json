@@ -1,0 +1,1981 @@
+{
+	"info": {
+		"_postman_id": "cb68555c-62bd-47ef-be2c-fff27d65e8cd",
+		"name": "Request",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40433249",
+		"_collection_link": "https://interstellar-flare-590571.postman.co/workspace/Cargonaut~2ca9171f-5a48-4665-991e-fde1470c5376/collection/40433249-cb68555c-62bd-47ef-be2c-fff27d65e8cd?action=share&source=collection_link&creator=40433249"
+	},
+	"item": [
+		{
+			"name": "createRequest minimum",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzMxODgyOSwiZXhwIjoxNzM3NDA1MjI5fQ.E1JfaGNo3ViEbj_yXSIwPtGjoaWv1VL5wfqBSkzh2Oo",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/Request/create?&startLocation=1&endLocation=2",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"create"
+					],
+					"query": [
+						{
+							"key": null,
+							"value": null
+						},
+						{
+							"key": "startLocation",
+							"value": "1"
+						},
+						{
+							"key": "endLocation",
+							"value": "2"
+						}
+					]
+				},
+				"description": "[http://localhost:8080/private/Request/create?&amp;startLocation={LocationID}](http://localhost:8080/private/Request/create?userId={USERID}&startLocation={LocationID})  \n&endLocation={LocationID}  \n&lsb={LocationID}  \n&lsb={LocationID}\n\nlsb is a list of mulible Locations\n\nverschiedene Requests können nicht die gleichen Locations haben( Ids müssen anders sein)\n\nz.B. Location 1, 2 und 3 können nur teil von Request 1 oder 2 sein, aber nicht von beiden"
+			},
+			"response": []
+		},
+		{
+			"name": "createRequest everything",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAzMzQyOCwiZXhwIjoxNzQxMDM3MDI4fQ.WIw_W6LioPjZfntE_DR_dSAbtG1CK3W1DYhhaNyhWC0",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"negotiable\" : true,\r\n    \"pricePeople\" : 1,\r\n    \"priceCargoPerVolume\" : 1.5,\r\n    \"restrictions\" : \"\",\r\n    \"requestedCapacityWeight\" : 100,\r\n    \"requestedCapacityPeople\" : 5,\r\n    \"requestedVolume\" : 1000,\r\n    \"startDate\": \"2027-02-07\",\r\n    \"endDate\": \"2027-02-07\",\r\n    \"startWeight\" : 100\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/Request/create?&startLocation=1&endLocation=2&lsb=2&lsb=3",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"create"
+					],
+					"query": [
+						{
+							"key": null,
+							"value": null
+						},
+						{
+							"key": "startLocation",
+							"value": "1"
+						},
+						{
+							"key": "endLocation",
+							"value": "2"
+						},
+						{
+							"key": "lsb",
+							"value": "2"
+						},
+						{
+							"key": "lsb",
+							"value": "3"
+						}
+					]
+				},
+				"description": "[http://localhost:8080/private/Request/create?&amp;startLocation={LocationID}](http://localhost:8080/private/Request/create?userId={USERID}&startLocation={LocationID})  \n&endLocation={LocationID}  \n&lsb={LocationID}  \n&lsb={LocationID}\n\nlsb is a list of mulible Locations\n\nverschiedene Requests können nicht die gleichen Locations haben( Ids müssen anders sein)\n\nz.B. Location 1, 2 und 3 können nur teil von Request 1 oder 2 sein, aber nicht von beiden"
+			},
+			"response": []
+		},
+		{
+			"name": "deleteRequest",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMTkwNywiZXhwIjo4NjQwMDE3MzcyMzE5MDd9.9psxm_Lhy3vF_JSHFdIWFqTxm5oFahx8vr6_PKrxAqs",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/del/2",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"del",
+						"2"
+					]
+				},
+				"description": "[http://localhost:8080/private/Request/del/{RequestID}](http://localhost:8080/private/Request/del/{RequestID}?uid={USERID})\n\nLocations have to be delted manually as the databse will throw a hissifit otherwise"
+			},
+			"response": []
+		},
+		{
+			"name": "getAll",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get By Email(Authentication priciple)",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MDk0NzY4OCwiZXhwIjoxNzQwOTUxMjg4fQ.Lj6RL8etcntY95dd6GWl11O2IoSNAQIbFCEDNu335Rc",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/e",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"e"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get By Email(public)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/e?email=john.doe@example.com",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"e"
+					],
+					"query": [
+						{
+							"key": "email",
+							"value": "john.doe@example.com"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get By Id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get By Id private",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by price per person",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/price/p/0.5",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"price",
+						"p",
+						"0.5"
+					]
+				},
+				"description": "Sicne this is for those that drive, it automatically has Lesser Equalls behaviour()"
+			},
+			"response": []
+		},
+		{
+			"name": "get by price per cargo(Volume)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/price/c/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"price",
+						"c",
+						"1"
+					]
+				},
+				"description": "Sicne this is for those that drive, it automatically has Lesser Equalls behaviour()"
+			},
+			"response": []
+		},
+		{
+			"name": "get by amount of people",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/requested/p/6",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"requested",
+						"p",
+						"6"
+					]
+				},
+				"description": "Sicne this is for those that drive, it automatically has Lesser Equalls behaviour()"
+			},
+			"response": []
+		},
+		{
+			"name": "get by amount of Cargo Weight",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/requested/cw/110",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"requested",
+						"cw",
+						"110"
+					]
+				},
+				"description": "Sicne this is for those that drive, it automatically has Lesser Equalls behaviour()"
+			},
+			"response": []
+		},
+		{
+			"name": "get by amount of Cargo Volume",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/requested/cv/2000",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"requested",
+						"cv",
+						"2000"
+					]
+				},
+				"description": "Sicne this is for those that drive, it automatically has Lesser Equalls behaviour()"
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startlocation(Country))",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzA1NTUwOCwiZXhwIjo4NjQwMDE3MzcwNTU1MDh9.sG7kAFdCjlwbnX_JWDDTzypkSRXMm36elasf16wbYso",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/slc?Country=fingstan",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"slc"
+					],
+					"query": [
+						{
+							"key": "Country",
+							"value": "fingstan"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startlocation(Staate))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/sls?Staate=ofviolence",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"sls"
+					],
+					"query": [
+						{
+							"key": "Staate",
+							"value": "ofviolence"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startlocation(PLZ))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/slp?PLZ=22853",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"slp"
+					],
+					"query": [
+						{
+							"key": "PLZ",
+							"value": "22853"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startlocation(Country Staate and PLZ))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/sl?Country=fingstan&Staate=ofviolence&PLZ=22853",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"sl"
+					],
+					"query": [
+						{
+							"key": "Country",
+							"value": "fingstan"
+						},
+						{
+							"key": "Staate",
+							"value": "ofviolence"
+						},
+						{
+							"key": "PLZ",
+							"value": "22853"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Endlocation(Country))",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzA1NTUwOCwiZXhwIjo4NjQwMDE3MzcwNTU1MDh9.sG7kAFdCjlwbnX_JWDDTzypkSRXMm36elasf16wbYso",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/elc?Country=fingstan",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"elc"
+					],
+					"query": [
+						{
+							"key": "Country",
+							"value": "fingstan"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Endlocation(Staate))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/els?Staate=ofviolence",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"els"
+					],
+					"query": [
+						{
+							"key": "Staate",
+							"value": "ofviolence"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Endlocation(PLZ))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/elp?PLZ=22853",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"elp"
+					],
+					"query": [
+						{
+							"key": "PLZ",
+							"value": "22853"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Endlocation(Country Staate and PLZ))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/el?Country=fingstan&Staate=ofviolence&PLZ=22853",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"el"
+					],
+					"query": [
+						{
+							"key": "Country",
+							"value": "fingstan"
+						},
+						{
+							"key": "Staate",
+							"value": "ofviolence"
+						},
+						{
+							"key": "PLZ",
+							"value": "22853"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by LocationsinBetween(Country))",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzA1NTUwOCwiZXhwIjo4NjQwMDE3MzcwNTU1MDh9.sG7kAFdCjlwbnX_JWDDTzypkSRXMm36elasf16wbYso",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/libc?Country=fingstan",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"libc"
+					],
+					"query": [
+						{
+							"key": "Country",
+							"value": "fingstan"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by LocationsinBetween(Staate))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/libs?Staate=ofviolence",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"libs"
+					],
+					"query": [
+						{
+							"key": "Staate",
+							"value": "ofviolence"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by LocationsinBetween(PLZ))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/libp?PLZ=22853",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"libp"
+					],
+					"query": [
+						{
+							"key": "PLZ",
+							"value": "22853"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by LocationsinBetween(Country Staate and PLZ))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/lib?Country=fingstan&Staate=ofviolence&PLZ=22853",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"lib"
+					],
+					"query": [
+						{
+							"key": "Country",
+							"value": "fingstan"
+						},
+						{
+							"key": "Staate",
+							"value": "ofviolence"
+						},
+						{
+							"key": "PLZ",
+							"value": "22853"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Status(not Started)",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzE2NDU0NywiZXhwIjo4NjQwMDE3MzcxNjQ1NDd9.Vo3p-FQHeTuN_5iPOkv0uNaZxY0Fl0oJJv1BtD3jQhI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/status/ns",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"status",
+						"ns"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Status(running)",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzE2NDc5MiwiZXhwIjo4NjQwMDE3MzcxNjQ3OTJ9.bLQf4JYhbYai7PoCiqo9mL7gUOJGXpcoNnNpOukmDoQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/status/r",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"status",
+						"r"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Status(Compleated)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/status/c",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"status",
+						"c"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by if Request has been accepted",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/accepted/false",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"accepted",
+						"false"
+					]
+				},
+				"description": "[http://localhost:8080/public/Request/accepted/](http://localhost:8080/public/Request/accepted/false){isaccepted}\n\nzwiegt alle Request die von jemanden angenommen wurden/noch nicht angenommen wurden  \n  \nisaccepted : boolean\n\ntrue = alle anzeigen die schon von jemanden angenommen wurden\n\nfalse = alle anzeigen die noch von keinem angenommen wurden"
+			},
+			"response": []
+		},
+		{
+			"name": "get by Negtoiable status",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/negotiable/true",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"negotiable",
+						"true"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startdate Exact",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzU1OSwiZXhwIjo4NjQwMDE3MzcyMzM1NTl9.qDmGdxA2x4GcqqCC_0pTCKfshuqVNcKXrM8XQCtrNeg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"startdate\" : \"2027-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/public/Request/startdate_e/",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"startdate_e",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startdate Greater Equals",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzU1OSwiZXhwIjo4NjQwMDE3MzcyMzM1NTl9.qDmGdxA2x4GcqqCC_0pTCKfshuqVNcKXrM8XQCtrNeg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"startdate\" : \"2027-02-03\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/public/Request/startdate_ge/",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"startdate_ge",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startdate between 2 dates",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"beginningOfRange\" : \"2023-02-07\",\r\n \"endOfRange\" : \"2027-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/public/Request/startdate_b/",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"startdate_b",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Enddate Exact",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzU1OSwiZXhwIjo4NjQwMDE3MzcyMzM1NTl9.qDmGdxA2x4GcqqCC_0pTCKfshuqVNcKXrM8XQCtrNeg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"enddate\" : \"2028-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/public/Request/enddate_e/",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"enddate_e",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Endate Greater Equals",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzU1OSwiZXhwIjo4NjQwMDE3MzcyMzM1NTl9.qDmGdxA2x4GcqqCC_0pTCKfshuqVNcKXrM8XQCtrNeg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"enddate\" : \"2028-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/public/Request/enddate_ge/",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"enddate_ge",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Enddate between 2 dates Copy",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"beginningOfRange\" : \"2023-02-07\",\r\n \"endOfRange\" : \"2027-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/public/Request/enddate_b/",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"enddate_b",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get all Eval_Driver",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/Evald/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"Evald",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get all Eval_Passanger",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Request/Evalp/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Request",
+						"Evalp",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get all Finished and owned (unevaled))",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzQHMuZGUiLCJmaXJzdE5hbWUiOiJzcyIsImxhc3ROYW1lIjoic3MiLCJpYXQiOjE3NDE0NTU3MjgsImV4cCI6MTc0MTQ1OTMyOH0.OwSLPkjeadmm77xI6M6RURxJ7IgpGtUE8UngYAMNRbQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/finished/owned",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"finished",
+						"owned"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get all Finished and Accepted (unevaled)",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzQHMuZGUiLCJmaXJzdE5hbWUiOiJzcyIsImxhc3ROYW1lIjoic3MiLCJpYXQiOjE3NDE0NTU3MjgsImV4cCI6MTc0MTQ1OTMyOH0.OwSLPkjeadmm77xI6M6RURxJ7IgpGtUE8UngYAMNRbQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/finished/accepted",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"finished",
+						"accepted"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get all by in accepted",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/accepted",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"accepted"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "set_update startdate",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzM1OCwiZXhwIjo4NjQwMDE3MzcyMzMzNTh9.t8TYn9zrULEaRUr6cUG6wbOEKNAlN_qWsMUXUUdWWP0",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"startdate\" : \"2027-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/s/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"s",
+						"1"
+					]
+				},
+				"description": "http://localhost:8080/private/Request/add/s/{requestID}\n\n  \ndate muss via jason body übertragen werden(see below) datum muss in der zukunft liegen oder es gibt ein error"
+			},
+			"response": []
+		},
+		{
+			"name": "set_update enddate",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzM1OCwiZXhwIjo4NjQwMDE3MzcyMzMzNTh9.t8TYn9zrULEaRUr6cUG6wbOEKNAlN_qWsMUXUUdWWP0",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"enddate\" : \"2028-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/e/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"e",
+						"1"
+					]
+				},
+				"description": "[http://localhost:8080/private/Request/add/e/{requestID}](http://localhost:8080/private/Request/add/s/{requestID})\n\ndate muss via jason body übertragen werden(see below) datum muss in der zukunft liegen oder es gibt ein error"
+			},
+			"response": []
+		},
+		{
+			"name": "advance Status",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzE2NDc5MiwiZXhwIjo4NjQwMDE3MzcxNjQ3OTJ9.bLQf4JYhbYai7PoCiqo9mL7gUOJGXpcoNnNpOukmDoQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/a/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"a",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "change if negotiable",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIyNTc4NSwiZXhwIjo4NjQwMDE3MzcyMjU3ODV9.uQWu9ZjmU5KsTVhVOLPsdRH7KJjwoaHcX9g-CjZQ9HA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/n/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"n",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "set Accepted by User",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIyNzg3NCwiZXhwIjo4NjQwMDE3MzcyMjc4NzR9.Exp449jB7qhDyV2gDy2Y6wDlHHO-k--uZ3TABglxhb0",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"startweight\" : 0\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/accepted/1&1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"accepted",
+						"1&1"
+					]
+				},
+				"description": "[http://localhost:8080/private/Request/add/accepted/{requestID}&amp;{userID}](http://localhost:8080/private/Request/add/accepted/{requestID}&{userID})\n\nsorgt dafür das user mit der id {userID\\] all fahrer für denn Request {requestID} hinzugefügt wird /\n\nsorgt dafür das der Request nun als acceptiert gilt\n\nstartweight is die menege an cargo die der fahrer bereits im wagen hat, wird für eine der statisticen in experiance benötigt"
+			},
+			"response": []
+		},
+		{
+			"name": "remove accepted User from request",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIyNzg3NCwiZXhwIjo4NjQwMDE3MzcyMjc4NzR9.Exp449jB7qhDyV2gDy2Y6wDlHHO-k--uZ3TABglxhb0",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/remove/accepted/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"remove",
+						"accepted",
+						"1"
+					]
+				},
+				"description": "http://localhost:8080/private/Request/remove/accepted/{requestID}\n\nsorgt dafür das der Request nicht mehr alss akzeptiert gilt und entfernt denn nutzer der uhrsprünglich akzeptiert hatte"
+			},
+			"response": []
+		},
+		{
+			"name": "change Price per person",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzU1OSwiZXhwIjo4NjQwMDE3MzcyMzM1NTl9.qDmGdxA2x4GcqqCC_0pTCKfshuqVNcKXrM8XQCtrNeg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/price/p/1&199",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"price",
+						"p",
+						"1&199"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "change Price per Cargo by Volume",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzU1OSwiZXhwIjo4NjQwMDE3MzcyMzM1NTl9.qDmGdxA2x4GcqqCC_0pTCKfshuqVNcKXrM8XQCtrNeg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/price/c/1&199",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"price",
+						"c",
+						"1&199"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add Eval Driver",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczODI2NjM3MCwiZXhwIjoxNzM4MzUyNzcwfQ.MP6ghZd5LCq_CMqqipvgt4dZJCRGNNe2EKfSRoRYsd8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "vprivate/Request/add/ed/1?edid=1",
+					"host": [
+						"vprivate"
+					],
+					"path": [
+						"Request",
+						"add",
+						"ed",
+						"1"
+					],
+					"query": [
+						{
+							"key": "edid",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add Eval Passanger",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczODI2NjM3MCwiZXhwIjoxNzM4MzUyNzcwfQ.MP6ghZd5LCq_CMqqipvgt4dZJCRGNNe2EKfSRoRYsd8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/ep/1?epid=1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"ep",
+						"1"
+					],
+					"query": [
+						{
+							"key": "epid",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add Location in between",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyMjQyMSwiZXhwIjoxNzQxMDI2MDIxfQ.Jq6GLL3G3wQIspgvA1rtaN7nIhJfIUIjr8rYmXNKAk8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/Location/ib/1?lsb=17",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"Location",
+						"ib",
+						"1"
+					],
+					"query": [
+						{
+							"key": "lsb",
+							"value": "17"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "remove Location in between",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyMjkyMiwiZXhwIjoxNzQxMDI2NTIyfQ.ov7U6QjHigRKRvLBJXznXf1HCY-mHWJGf9v5mb6RT3Q",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/remove/Location/ib/1?lsb=17",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"remove",
+						"Location",
+						"ib",
+						"1"
+					],
+					"query": [
+						{
+							"key": "lsb",
+							"value": "17"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "set requested capacity People",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyNjUzNSwiZXhwIjoxNzQxMDMwMTM1fQ.umKYWAlOTxK1Oq6-3EyXUdM0ZQz7bdWHpscsTbs3VmY",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/Capacity/People/1&5",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"Capacity",
+						"People",
+						"1&5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "set requested capacity Weight",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyNjUzNSwiZXhwIjoxNzQxMDMwMTM1fQ.umKYWAlOTxK1Oq6-3EyXUdM0ZQz7bdWHpscsTbs3VmY",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/Capacity/Weight/1&3",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"Capacity",
+						"Weight",
+						"1&3"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "set requested Volume",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyNjUzNSwiZXhwIjoxNzQxMDMwMTM1fQ.umKYWAlOTxK1Oq6-3EyXUdM0ZQz7bdWHpscsTbs3VmY",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/Capacity/Volume/1&55",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"Capacity",
+						"Volume",
+						"1&55"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "change start Location",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyODA1NSwiZXhwIjoxNzQxMDMxNjU1fQ.Mtyvn4CrvPfE2LGTap2Un-MNGJuNHGy1doB_CGpXNF0",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/Location/s/1?startLocation=4",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"Location",
+						"s",
+						"1"
+					],
+					"query": [
+						{
+							"key": "startLocation",
+							"value": "4"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "change end Location",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyODA1NSwiZXhwIjoxNzQxMDMxNjU1fQ.Mtyvn4CrvPfE2LGTap2Un-MNGJuNHGy1doB_CGpXNF0",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/Location/e/1?endLocation=4",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"Location",
+						"e",
+						"1"
+					],
+					"query": [
+						{
+							"key": "endLocation",
+							"value": "4"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "lazy update",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTMxMTE1NCwiZXhwIjoxNzQxMzE0NzU0fQ.4vVvKWoxesMtOfSN4f4VzRQAH6vCztbTlip0S2E4tN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{   \r\n    \"ID\" : 1 ,\r\n    \"user\" : {\r\n        \"ID\": 1,\r\n        \"email\": \"john.doe@example.com\",\r\n        \"firstName\": \"John\",\r\n        \"lastName\": \"Doe\",\r\n        \"id\": 1\r\n    },\r\n    \"negotiable\" : false,\r\n    \"pricePeople\" : 2,\r\n    \"priceCargoPerVolume\" : 1.3,\r\n    \"restrictions\" : \"Smoking\",\r\n    \"requestedCapacityWeight\" : 10,\r\n    \"requestedCapacityPeople\" : 50,\r\n    \"requestedVolume\" : 1,\r\n    \"startDate\": \"2028-02-07\",\r\n    \"endDate\": \"2028-02-07\",\r\n    \"startweight\" : 1000\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/?&startLocation=1&endLocation=4&lsb=2&lsb=5",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						""
+					],
+					"query": [
+						{
+							"key": null,
+							"value": null
+						},
+						{
+							"key": "startLocation",
+							"value": "1"
+						},
+						{
+							"key": "endLocation",
+							"value": "4"
+						},
+						{
+							"key": "lsb",
+							"value": "2"
+						},
+						{
+							"key": "lsb",
+							"value": "5"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

@@ -1,0 +1,22 @@
+# Build outputs and dependencies
+**/target/
+**/node_modules/
+**/dist/
+**/.idea/
+**/.vscode/
+**/.DS_Store
+
+# Local runtime data and personal uploads
+**/data/
+**/uploads/
+**/*.mv.db
+
+# Secrets and locally generated certificates
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.p12
+**/*.jks
+**/*.key
+**/*.crt

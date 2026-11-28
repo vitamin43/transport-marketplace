@@ -1,0 +1,564 @@
+{
+	"info": {
+		"_postman_id": "579653ef-9d05-4956-a88f-8820adef1c5d",
+		"name": "Benutzer",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40433249",
+		"_collection_link": "https://interstellar-flare-590571.postman.co/workspace/Cargonaut~2ca9171f-5a48-4665-991e-fde1470c5376/collection/31565237-579653ef-9d05-4956-a88f-8820adef1c5d?action=share&source=collection_link&creator=40433249"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "registrieren",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"firstName\": \"John\",\n  \"lastName\": \"Doe\",\n  \"email\": \"john.doe@example.com\",\n  \"password\": \"Password1!\",\n  \"birthday\": \"1990-01-01\",\n  \"phone_number\": \"+12345678901\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://localhost:8443/auth/register",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "8443",
+							"path": [
+								"auth",
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "anmelden",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"john.doe@example.com\",\n    \"password\": \"Password1!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://localhost:8443/auth/login",
+							"protocol": "https",
+							"host": [
+								"localhost"
+							],
+							"port": "8443",
+							"path": [
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Benutzerdaten",
+			"item": [
+				{
+					"name": "Privat",
+					"item": [
+						{
+							"name": "Guthaben",
+							"item": [
+								{
+									"name": "Benutzerguthaben aufrufen",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNDU2NDE0MSwiZXhwIjoxNzM0NjUwNTQxfQ.9EdQ8V528PhQ493m3cVb-ZAaPVxRCaB4Yv6W0zgMCuM",
+													"type": "string"
+												}
+											]
+										},
+										"method": "GET",
+										"header": [],
+										"url": {
+											"raw": "https://localhost:8443/private/user/credit",
+											"protocol": "https",
+											"host": [
+												"localhost"
+											],
+											"port": "8443",
+											"path": [
+												"private",
+												"user",
+												"credit"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "Benutzerguthaben aufladen",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNDYzMjMwMCwiZXhwIjoxNzM0NzE4NzAwfQ.7Sf9m_xOyK4nQmdlYt33Sx8hQ4kRwDCeh4kq__URrfU",
+													"type": "string"
+												}
+											]
+										},
+										"method": "PUT",
+										"header": [],
+										"body": {
+											"mode": "raw",
+											"raw": "120.14",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "https://localhost:8443/private/user/topUp",
+											"protocol": "https",
+											"host": [
+												"localhost"
+											],
+											"port": "8443",
+											"path": [
+												"private",
+												"user",
+												"topUp"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "Nachrichten",
+							"item": [
+								{
+									"name": "Sende Nachricht",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ2YWxlbnRpbi5zY2h3YWJAZXhhbXBsZS5jb20iLCJmaXJzdE5hbWUiOiJWYWxlbnRpbiIsImxhc3ROYW1lIjoiU2Nod2FiIiwiaWF0IjoxNzM0OTYwNTI1LCJleHAiOjE3MzUwNDY5MjV9.YSYnSFha2qWvZZ4y3RMlvQfpD-atJWI8_Xnl1AJ2uHU",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "formdata",
+											"formdata": [
+												{
+													"key": "recipientEmail",
+													"value": "john.doe@example.com",
+													"type": "text"
+												},
+												{
+													"key": "content",
+													"value": "Hallo, wie gehts es Ihnen?",
+													"type": "text"
+												}
+											]
+										},
+										"url": {
+											"raw": "https://localhost:8443/private/messages/send",
+											"protocol": "https",
+											"host": [
+												"localhost"
+											],
+											"port": "8443",
+											"path": [
+												"private",
+												"messages",
+												"send"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "Lade Konversation von Benutzern",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNDYzNTA0MCwiZXhwIjoxNzM0NzIxNDQwfQ.UA8vy_1Jh3qf5zpWPHnOSYNYu7qkDEIit938Bs9T-Pw",
+													"type": "string"
+												}
+											]
+										},
+										"method": "GET",
+										"header": [],
+										"url": {
+											"raw": "https://localhost:8443/private/messages/conversation?recipientEmail=valentin.schwab@example.com",
+											"protocol": "https",
+											"host": [
+												"localhost"
+											],
+											"port": "8443",
+											"path": [
+												"private",
+												"messages",
+												"conversation"
+											],
+											"query": [
+												{
+													"key": "recipientEmail",
+													"value": "valentin.schwab@example.com"
+												}
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "Erhalte alle Nachrichten",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIwNjQ4NCwiZXhwIjoxNzM3MjkyODg0fQ.w2soeetDKpMB_Z80XBWC_mhaJgVrDCY48SGXsyjX96s",
+													"type": "string"
+												}
+											]
+										},
+										"method": "GET",
+										"header": [],
+										"url": {
+											"raw": "https://localhost:8443/private/messages/lastMessages",
+											"protocol": "https",
+											"host": [
+												"localhost"
+											],
+											"port": "8443",
+											"path": [
+												"private",
+												"messages",
+												"lastMessages"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "Profilbild",
+							"item": [
+								{
+									"name": "Lade Benutzer Profilbild hoch",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNDYzMjY4MywiZXhwIjoxNzM0NzE5MDgzfQ.a6aBzS2hKh70RzNAyUeYF4tAqafKGBr_GNEqZIIH1Qo",
+													"type": "string"
+												}
+											]
+										},
+										"method": "POST",
+										"header": [],
+										"body": {
+											"mode": "formdata",
+											"formdata": [
+												{
+													"key": "file",
+													"type": "file",
+													"src": "/home/valentin/Bilder/Test/363238217_6586203411499615_8376611434854747279_n.png"
+												}
+											]
+										},
+										"url": {
+											"raw": "https://localhost:8443/private/user/uploadPI",
+											"protocol": "https",
+											"host": [
+												"localhost"
+											],
+											"port": "8443",
+											"path": [
+												"private",
+												"user",
+												"uploadPI"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "Benutzer Profilbild abrufen",
+									"protocolProfileBehavior": {
+										"disableBodyPruning": true
+									},
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNDU2NDE0MSwiZXhwIjoxNzM0NjUwNTQxfQ.9EdQ8V528PhQ493m3cVb-ZAaPVxRCaB4Yv6W0zgMCuM",
+													"type": "string"
+												}
+											]
+										},
+										"method": "GET",
+										"header": [],
+										"body": {
+											"mode": "formdata",
+											"formdata": []
+										},
+										"url": {
+											"raw": "https://localhost:8443/private/user/getPI",
+											"protocol": "https",
+											"host": [
+												"localhost"
+											],
+											"port": "8443",
+											"path": [
+												"private",
+												"user",
+												"getPI"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "Benutzer Profilbild löschen",
+									"request": {
+										"auth": {
+											"type": "bearer",
+											"bearer": [
+												{
+													"key": "token",
+													"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNTQ4NjU1OSwiZXhwIjoxNzM1NTcyOTU5fQ.CR8Fw9XMP_MCJlcmOKdnMne6nIxgHaDPcub0B35rO1Y",
+													"type": "string"
+												}
+											]
+										},
+										"method": "DELETE",
+										"header": [],
+										"url": {
+											"raw": "https://localhost:8443/private/user/deletePI",
+											"protocol": "https",
+											"host": [
+												"localhost"
+											],
+											"port": "8443",
+											"path": [
+												"private",
+												"user",
+												"deletePI"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "Benutzerdaten abrufen",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNTEzNzU2MiwiZXhwIjoxNzM1MjIzOTYyfQ.OIMvsH2uOFc_-KDWchKKYkgujSxeGpuUrw8iwvDGjLQ",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://localhost:8443/private/user",
+									"protocol": "https",
+									"host": [
+										"localhost"
+									],
+									"port": "8443",
+									"path": [
+										"private",
+										"user"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Benutzer Email abrufen",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MDc1MzAxMCwiZXhwIjoxNzQwNzU2NjEwfQ.UB6Z4J_9xb6zYA17DG8XARKR8144kf0cinLgv0vpXTs",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://localhost:8443/private/user/email",
+									"protocol": "https",
+									"host": [
+										"localhost"
+									],
+									"port": "8443",
+									"path": [
+										"private",
+										"user",
+										"email"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Benutzerdaten ändern",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXMudGluaXR1c0BleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IlRlc3R1cyIsImxhc3ROYW1lIjoiVGluaXR1cyIsImlhdCI6MTczNzE2MTQwNywiZXhwIjoxNzM3MjQ3ODA3fQ.YICwEZHJXPXDGjlR1Q4zARmEcGTYYk1wnE9l8V3H5y8",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"firstName\": \"Valentin\",\n  \"lastName\": \"Schwab\",\n  \"birthday\": \"2001-01-01\",\n  \"phone_number\": \"+0987654321\",\n  \"note\": \"Hello World!\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://localhost:8443/private/user",
+									"protocol": "https",
+									"host": [
+										"localhost"
+									],
+									"port": "8443",
+									"path": [
+										"private",
+										"user"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Public",
+					"item": [
+						{
+							"name": "Benutzerdaten abrufen",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "https://localhost:8443/public/user?email=john.doe@example.com",
+									"protocol": "https",
+									"host": [
+										"localhost"
+									],
+									"port": "8443",
+									"path": [
+										"public",
+										"user"
+									],
+									"query": [
+										{
+											"key": "email",
+											"value": "john.doe@example.com"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Profilbild abrufen",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "https://localhost:8443/public/user/getPI?email=john.doe@example.com",
+									"protocol": "https",
+									"host": [
+										"localhost"
+									],
+									"port": "8443",
+									"path": [
+										"public",
+										"user",
+										"getPI"
+									],
+									"query": [
+										{
+											"key": "email",
+											"value": "john.doe@example.com"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		}
+	]
+}

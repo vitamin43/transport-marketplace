@@ -1,0 +1,1978 @@
+{
+	"info": {
+		"_postman_id": "db0b9e61-77ba-43fa-9576-c658afbc8429",
+		"name": "Offer",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40433249",
+		"_collection_link": "https://interstellar-flare-590571.postman.co/workspace/Cargonaut~2ca9171f-5a48-4665-991e-fde1470c5376/collection/40433249-db0b9e61-77ba-43fa-9576-c658afbc8429?action=share&source=collection_link&creator=40433249"
+	},
+	"item": [
+		{
+			"name": "createOffer minimum",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMDY1NiwiZXhwIjo4NjQwMDE3MzcyMzA2NTZ9.K8gFGI81-JMVPYEAn4cl-HWWNLMhmc6SdarFPIqHRww",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/create?&startLocation=1&endLocation=2&vehicleId=1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"create"
+					],
+					"query": [
+						{
+							"key": null,
+							"value": null
+						},
+						{
+							"key": "startLocation",
+							"value": "1"
+						},
+						{
+							"key": "endLocation",
+							"value": "2"
+						},
+						{
+							"key": "vehicleId",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "createOffer everything",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MDk0OTM5OSwiZXhwIjoxNzQwOTUyOTk5fQ.dPOPA_dO4iBXHo4EfWwmB_WPmPfo7Ak3VCsIwL9qSeE",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"negotiable\" : true,\r\n    \"pricePeople\" : 1,\r\n    \"priceCargoPerVolume\" : 1.5,\r\n    \"restrictions\" : \"\",\r\n    \"requestedCapacityWeight\" : 100,\r\n    \"requestedCapacityPeople\" : 5,\r\n    \"remainingVolume\" : 1000,\r\n    \"startDate\": \"2024-02-07\",\r\n    \"endDate\": \"2024-02-07\",\r\n    \"startweight\" : 100\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/create?&startLocation=1&endLocation=2&lsb=2&lsb=3&vehicleId=1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"create"
+					],
+					"query": [
+						{
+							"key": null,
+							"value": null
+						},
+						{
+							"key": "startLocation",
+							"value": "1"
+						},
+						{
+							"key": "endLocation",
+							"value": "2"
+						},
+						{
+							"key": "lsb",
+							"value": "2"
+						},
+						{
+							"key": "lsb",
+							"value": "3"
+						},
+						{
+							"key": "vehicleId",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "deleteOffer",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMTkwNywiZXhwIjo4NjQwMDE3MzcyMzE5MDd9.9psxm_Lhy3vF_JSHFdIWFqTxm5oFahx8vr6_PKrxAqs",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/del/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"del",
+						"1"
+					]
+				},
+				"description": "[http://localhost:8080/private/Request/del/{RequestID}](http://localhost:8080/private/Request/del/{RequestID}?uid={USERID})\n\nLocations have to be delted manually as the databse will throw a hissifit otherwise"
+			},
+			"response": []
+		},
+		{
+			"name": "getAll",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get By Email(Authentication priciple)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/e",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"e"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get By Email(public)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/e?email=john.doe@example.com",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"e"
+					],
+					"query": [
+						{
+							"key": "email",
+							"value": "john.doe@example.com"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get By Id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/2",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by price per person",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/price/p/0.5",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"price",
+						"p",
+						"0.5"
+					]
+				},
+				"description": "Sicne this is for those that drive, it automatically has Greater Equalls behaviour()"
+			},
+			"response": []
+		},
+		{
+			"name": "get by price per cargo(Volume)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/price/c/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"price",
+						"c",
+						"1"
+					]
+				},
+				"description": "Sicne this is for those that drive, it automatically has Greater Equalls behaviour()"
+			},
+			"response": []
+		},
+		{
+			"name": "get by remaining capacity people",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/remaining/p/106",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"remaining",
+						"p",
+						"106"
+					]
+				},
+				"description": "Sicne this is for those that drive, it automatically has Lesser Equalls behaviour()"
+			},
+			"response": []
+		},
+		{
+			"name": "get by remaining capacity Cargo Weight",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/remaining/cw/110",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"remaining",
+						"cw",
+						"110"
+					]
+				},
+				"description": "Sicne this is for those that drive, it automatically has Lesser Equalls behaviour()"
+			},
+			"response": []
+		},
+		{
+			"name": "get by remaining capacity Cargo Volume",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/remaining/cv/1000",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"remaining",
+						"cv",
+						"1000"
+					]
+				},
+				"description": "Sicne this is for those that drive, it automatically has Lesser Equalls behaviour()"
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startlocation(Country))",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzA1NTUwOCwiZXhwIjo4NjQwMDE3MzcwNTU1MDh9.sG7kAFdCjlwbnX_JWDDTzypkSRXMm36elasf16wbYso",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/slc?Country=fingstan",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"slc"
+					],
+					"query": [
+						{
+							"key": "Country",
+							"value": "fingstan"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startlocation(Staate))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/sls?Staate=ofviolence",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"sls"
+					],
+					"query": [
+						{
+							"key": "Staate",
+							"value": "ofviolence"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startlocation(PLZ))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/slp?PLZ=22853",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"slp"
+					],
+					"query": [
+						{
+							"key": "PLZ",
+							"value": "22853"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startlocation(Country Staate and PLZ))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/sl?Country=fingstan&Staate=ofviolence&PLZ=22853",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"sl"
+					],
+					"query": [
+						{
+							"key": "Country",
+							"value": "fingstan"
+						},
+						{
+							"key": "Staate",
+							"value": "ofviolence"
+						},
+						{
+							"key": "PLZ",
+							"value": "22853"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Endlocation(Country))",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzA1NTUwOCwiZXhwIjo4NjQwMDE3MzcwNTU1MDh9.sG7kAFdCjlwbnX_JWDDTzypkSRXMm36elasf16wbYso",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/elc?Country=fingstan",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"elc"
+					],
+					"query": [
+						{
+							"key": "Country",
+							"value": "fingstan"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Endlocation(Staate))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/els?Staate=ofviolence",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"els"
+					],
+					"query": [
+						{
+							"key": "Staate",
+							"value": "ofviolence"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Endlocation(PLZ))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/elp?PLZ=22853",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"elp"
+					],
+					"query": [
+						{
+							"key": "PLZ",
+							"value": "22853"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Endlocation(Country Staate and PLZ))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/el?Country=fingstan&Staate=ofviolence&PLZ=22853",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"el"
+					],
+					"query": [
+						{
+							"key": "Country",
+							"value": "fingstan"
+						},
+						{
+							"key": "Staate",
+							"value": "ofviolence"
+						},
+						{
+							"key": "PLZ",
+							"value": "22853"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by LocationsinBetween(Country))",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzA1NTUwOCwiZXhwIjo4NjQwMDE3MzcwNTU1MDh9.sG7kAFdCjlwbnX_JWDDTzypkSRXMm36elasf16wbYso",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/libc?Country=fingstan",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"libc"
+					],
+					"query": [
+						{
+							"key": "Country",
+							"value": "fingstan"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by LocationsinBetween(Staate))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/libs?Staate=ofviolence",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"libs"
+					],
+					"query": [
+						{
+							"key": "Staate",
+							"value": "ofviolence"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by LocationsinBetween(PLZ))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/libp?PLZ=22853",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"libp"
+					],
+					"query": [
+						{
+							"key": "PLZ",
+							"value": "22853"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by LocationsinBetween(Country Staate and PLZ))",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/lib?Country=fingstan&Staate=ofviolence&PLZ=22853",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"lib"
+					],
+					"query": [
+						{
+							"key": "Country",
+							"value": "fingstan"
+						},
+						{
+							"key": "Staate",
+							"value": "ofviolence"
+						},
+						{
+							"key": "PLZ",
+							"value": "22853"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Status(not Started)",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzE2NDU0NywiZXhwIjo4NjQwMDE3MzcxNjQ1NDd9.Vo3p-FQHeTuN_5iPOkv0uNaZxY0Fl0oJJv1BtD3jQhI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/status/ns",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"status",
+						"ns"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Status(running)",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzE2NDc5MiwiZXhwIjo4NjQwMDE3MzcxNjQ3OTJ9.bLQf4JYhbYai7PoCiqo9mL7gUOJGXpcoNnNpOukmDoQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/status/r",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"status",
+						"r"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Status(Compleated)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/status/c",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"status",
+						"c"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Negtoiable status",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/negotiable/true",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"negotiable",
+						"true"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startdate Exact",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzU1OSwiZXhwIjo4NjQwMDE3MzcyMzM1NTl9.qDmGdxA2x4GcqqCC_0pTCKfshuqVNcKXrM8XQCtrNeg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"startdate\" : \"2027-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/startdate_e/",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"startdate_e",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startdate Greater Equals",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzU1OSwiZXhwIjo4NjQwMDE3MzcyMzM1NTl9.qDmGdxA2x4GcqqCC_0pTCKfshuqVNcKXrM8XQCtrNeg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"startdate\" : \"2027-02-03\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/startdate_ge/",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"startdate_ge",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Startdate between 2 dates",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"beginningOfRange\" : \"2023-02-07\",\r\n \"endOfRange\" : \"2027-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/startdate_b/",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"startdate_b",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Enddate Exact",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzU1OSwiZXhwIjo4NjQwMDE3MzcyMzM1NTl9.qDmGdxA2x4GcqqCC_0pTCKfshuqVNcKXrM8XQCtrNeg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"enddate\" : \"2028-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/enddate_e/",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"enddate_e",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Endate Greater Equals",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzU1OSwiZXhwIjo4NjQwMDE3MzcyMzM1NTl9.qDmGdxA2x4GcqqCC_0pTCKfshuqVNcKXrM8XQCtrNeg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"enddate\" : \"2028-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/enddate_ge/",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"enddate_ge",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by Enddate between 2 dates",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"beginningOfRange\" : \"2023-02-07\",\r\n \"endOfRange\" : \"2027-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/enddate_b/",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"enddate_b",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get all Eval_Driver",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/Evald/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"Evald",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get all Eval_Passanger",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/Offer/Evalp/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"Offer",
+						"Evalp",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get all Finished and owned (unevaled))",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzQHMuZGUiLCJmaXJzdE5hbWUiOiJzcyIsImxhc3ROYW1lIjoic3MiLCJpYXQiOjE3NDE0NTU3MjgsImV4cCI6MTc0MTQ1OTMyOH0.OwSLPkjeadmm77xI6M6RURxJ7IgpGtUE8UngYAMNRbQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/finished/owned",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"finished",
+						"owned"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get all Finished and on takerlist (unevaled)",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzQHMuZGUiLCJmaXJzdE5hbWUiOiJzcyIsImxhc3ROYW1lIjoic3MiLCJpYXQiOjE3NDE0NTU3MjgsImV4cCI6MTc0MTQ1OTMyOH0.OwSLPkjeadmm77xI6M6RURxJ7IgpGtUE8UngYAMNRbQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/finished/taken",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"finished",
+						"taken"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get All by in Takerlist",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/taken",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"taken"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "set_update startdate",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzA1MzQ2MiwiZXhwIjo4NjQwMDE3MzcwNTM0NjJ9.aBSVKmFv0IcrztrmxSWaJi1NTbRUkNEX0e4tJomXboI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"startdate\" : \"2027-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/s/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"s",
+						"1"
+					]
+				},
+				"description": "http://localhost:8080/private/Request/add/s/{requestID}\n\n  \ndate muss via jason body übertragen werden(see below) datum muss in der zukunft liegen oder es gibt ein error"
+			},
+			"response": []
+		},
+		{
+			"name": "set_update enddate",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzA1NDA4NiwiZXhwIjo4NjQwMDE3MzcwNTQwODZ9.JfePQ3HfiIuLNfaxl5tp_62nKrA3O_FOhuSodDeu5zA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n \"enddate\" : \"2028-02-07\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/e/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"e",
+						"1"
+					]
+				},
+				"description": "[http://localhost:8080/private/Request/add/e/{requestID}](http://localhost:8080/private/Request/add/s/{requestID})\n\ndate muss via jason body übertragen werden(see below) datum muss in der zukunft liegen oder es gibt ein error"
+			},
+			"response": []
+		},
+		{
+			"name": "advance Status",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzE2NDc5MiwiZXhwIjo4NjQwMDE3MzcxNjQ3OTJ9.bLQf4JYhbYai7PoCiqo9mL7gUOJGXpcoNnNpOukmDoQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/a/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"a",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "change if negotiable",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIyNTc4NSwiZXhwIjo4NjQwMDE3MzcyMjU3ODV9.uQWu9ZjmU5KsTVhVOLPsdRH7KJjwoaHcX9g-CjZQ9HA",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/n/1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"n",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add taker",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMDY1NiwiZXhwIjo4NjQwMDE3MzcyMzA2NTZ9.K8gFGI81-JMVPYEAn4cl-HWWNLMhmc6SdarFPIqHRww",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/t/1&1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"t",
+						"1&1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "removetaker",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMDY1NiwiZXhwIjo4NjQwMDE3MzcyMzA2NTZ9.K8gFGI81-JMVPYEAn4cl-HWWNLMhmc6SdarFPIqHRww",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/remove/t/1&1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"remove",
+						"t",
+						"1&1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "change Price per person",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzU1OSwiZXhwIjo4NjQwMDE3MzcyMzM1NTl9.qDmGdxA2x4GcqqCC_0pTCKfshuqVNcKXrM8XQCtrNeg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/price/p/1&199",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"price",
+						"p",
+						"1&199"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "change Price per Cargo by Volume",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzU1OSwiZXhwIjo4NjQwMDE3MzcyMzM1NTl9.qDmGdxA2x4GcqqCC_0pTCKfshuqVNcKXrM8XQCtrNeg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/price/c/1&199",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"price",
+						"c",
+						"1&199"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add Eval Driver",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczODI2NjM3MCwiZXhwIjoxNzM4MzUyNzcwfQ.MP6ghZd5LCq_CMqqipvgt4dZJCRGNNe2EKfSRoRYsd8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/ed/1?edid=1&to=1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"ed",
+						"1"
+					],
+					"query": [
+						{
+							"key": "edid",
+							"value": "1"
+						},
+						{
+							"key": "to",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add Eval Passanger",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczODI2NjM3MCwiZXhwIjoxNzM4MzUyNzcwfQ.MP6ghZd5LCq_CMqqipvgt4dZJCRGNNe2EKfSRoRYsd8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Request/add/ep/1?epid=1",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Request",
+						"add",
+						"ep",
+						"1"
+					],
+					"query": [
+						{
+							"key": "epid",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "change Vehicle used",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMDY1NiwiZXhwIjo4NjQwMDE3MzcyMzA2NTZ9.K8gFGI81-JMVPYEAn4cl-HWWNLMhmc6SdarFPIqHRww",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"remainingCapacityPeople\" : 5,\r\n    \"remainingCapacityWeight\" : 5,\r\n    \"remainingVolume\" :  5\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/Vehicle1&2",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"Vehicle1&2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add Location in between",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyMjQyMSwiZXhwIjoxNzQxMDI2MDIxfQ.Jq6GLL3G3wQIspgvA1rtaN7nIhJfIUIjr8rYmXNKAk8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/Location/ib/1?lsb=17",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"Location",
+						"ib",
+						"1"
+					],
+					"query": [
+						{
+							"key": "lsb",
+							"value": "17"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "remove Location in between",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyMjQyMSwiZXhwIjoxNzQxMDI2MDIxfQ.Jq6GLL3G3wQIspgvA1rtaN7nIhJfIUIjr8rYmXNKAk8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/remove/Location/ib/1?lsb=17",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"remove",
+						"Location",
+						"ib",
+						"1"
+					],
+					"query": [
+						{
+							"key": "lsb",
+							"value": "17"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "set remaining capacity People",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyNDM1MywiZXhwIjoxNzQxMDI3OTUzfQ.cQc2z851EYhH7qoF_eAAH1Ok86tXHTIMim84z8FdOJk",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/Capacity/People/1&5",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"Capacity",
+						"People",
+						"1&5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "set remaining capacity Weight",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyNDM1MywiZXhwIjoxNzQxMDI3OTUzfQ.cQc2z851EYhH7qoF_eAAH1Ok86tXHTIMim84z8FdOJk",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/Capacity/Weight/1&5.3",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"Capacity",
+						"Weight",
+						"1&5.3"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "set remaining Volume",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyNDM1MywiZXhwIjoxNzQxMDI3OTUzfQ.cQc2z851EYhH7qoF_eAAH1Ok86tXHTIMim84z8FdOJk",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/Capacity/People/1&5",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"Capacity",
+						"People",
+						"1&5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "change start Location",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyODA1NSwiZXhwIjoxNzQxMDMxNjU1fQ.Mtyvn4CrvPfE2LGTap2Un-MNGJuNHGy1doB_CGpXNF0",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/Location/s/1?startLocation=4",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"Location",
+						"s",
+						"1"
+					],
+					"query": [
+						{
+							"key": "startLocation",
+							"value": "4"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "change end Location",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTAyODA1NSwiZXhwIjoxNzQxMDMxNjU1fQ.Mtyvn4CrvPfE2LGTap2Un-MNGJuNHGy1doB_CGpXNF0",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/Location/e/1?endLocation=4",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						"Location",
+						"e",
+						"1"
+					],
+					"query": [
+						{
+							"key": "endLocation",
+							"value": "4"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "lazy update",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTc0MTMxMjQzNiwiZXhwIjoxNzQxMzE2MDM2fQ.hNR7L2ATIQcb_TMEHWz6amBxbbwu2NAf3oeyzGpfq9Q",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{   \r\n    \"ID\" : 1 ,\r\n    \"user\" : {\r\n        \"ID\": 1,\r\n        \"email\": \"john.doe@example.com\",\r\n        \"firstName\": \"John\",\r\n        \"lastName\": \"Doe\",\r\n        \"id\": 1\r\n    },\r\n    \"negotiable\" : false,\r\n    \"pricePeople\" : 2,\r\n    \"priceCargoPerVolume\" : 1.3,\r\n    \"restrictions\" : \"Smoking\",\r\n    \"remainingCapacityWeight\" : 10,\r\n    \"remainingCapacityPeople\" : 50,\r\n    \"remainingVolume\" : 1,\r\n    \"startDate\": \"2028-02-07\",\r\n    \"endDate\": \"2028-02-07\",\r\n    \"startweight\" : 1000\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/Offer/add/?&startLocation=1&endLocation=4&lsb=2&lsb=5&&vehicleId=2",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"Offer",
+						"add",
+						""
+					],
+					"query": [
+						{
+							"key": null,
+							"value": null
+						},
+						{
+							"key": "startLocation",
+							"value": "1"
+						},
+						{
+							"key": "endLocation",
+							"value": "4"
+						},
+						{
+							"key": "lsb",
+							"value": "2"
+						},
+						{
+							"key": "lsb",
+							"value": "5"
+						},
+						{
+							"key": null,
+							"value": null
+						},
+						{
+							"key": "vehicleId",
+							"value": "2"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

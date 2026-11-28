@@ -1,0 +1,34 @@
+stages:
+  - build-backend
+  - test-backend
+
+variables:
+  MAVEN_OPTS: "-Dmaven.repo.local=.m2/repository"
+
+cache:
+  key: maven-repo
+  paths:
+    - .m2/repository
+
+build-backend:
+  stage: build-backend
+  script:
+    - mkdir -p .m2/repository
+    - cd cargonaut
+    - mvn clean compile
+  tags:
+    - maven
+    - openjdk21
+  only:
+    - master
+
+test-backend:
+  stage: test-backend
+  script:
+    - cd cargonaut
+    - mvn test
+  tags:
+    - maven
+    - openjdk21
+  only:
+    - master

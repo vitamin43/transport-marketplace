@@ -1,0 +1,129 @@
+{
+	"info": {
+		"_postman_id": "b3f4d23e-bc4b-4933-83ac-3bff8ce1aa43",
+		"name": "Experience",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40433249",
+		"_collection_link": "https://interstellar-flare-590571.postman.co/workspace/Cargonaut~2ca9171f-5a48-4665-991e-fde1470c5376/collection/31565237-b3f4d23e-bc4b-4933-83ac-3bff8ce1aa43?action=share&source=collection_link&creator=40433249"
+	},
+	"item": [
+		{
+			"name": "Initalize",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzMyMzEwMCwiZXhwIjoxNzM3NDA5NTAwfQ.FhrKIknU37-JJjKoHVFK8eCqp9XF7kT-PhRCmpj3joM",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "    {\r\n        \"smoker\": true,\r\n        \"languages\": \"Deutsch\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/experience/initialize",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"experience",
+						"initialize"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzMyMzEwMCwiZXhwIjoxNzM3NDA5NTAwfQ.FhrKIknU37-JJjKoHVFK8eCqp9XF7kT-PhRCmpj3joM",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/private/experience",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"experience"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzMyMzEwMCwiZXhwIjoxNzM3NDA5NTAwfQ.FhrKIknU37-JJjKoHVFK8eCqp9XF7kT-PhRCmpj3joM",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "    {\r\n        \"numberOfPassengers\": 5,\r\n        \"totalWeight\": 10.0,\r\n        \"distance\": 11.0,\r\n        \"languages\": \"test\",\r\n        \"smoker\": \"false\",\r\n        \"other\": \"testing\"\r\n    }",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/experience/update",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"experience",
+						"update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Public get Experience",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

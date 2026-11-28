@@ -1,0 +1,28 @@
+name: Backend CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    name: Maven build and JUnit tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend/cargonaut
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+          cache-dependency-path: backend/cargonaut/pom.xml
+
+      - name: Build and run tests
+        run: mvn --batch-mode --no-transfer-progress clean verify

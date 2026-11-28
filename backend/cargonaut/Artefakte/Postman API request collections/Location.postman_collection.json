@@ -1,0 +1,112 @@
+{
+	"info": {
+		"_postman_id": "bf76893f-d8aa-4452-ae64-e33c12baedb9",
+		"name": "Location",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40433249",
+		"_collection_link": "https://interstellar-flare-590571.postman.co/workspace/Cargonaut~2ca9171f-5a48-4665-991e-fde1470c5376/collection/40433249-bf76893f-d8aa-4452-ae64-e33c12baedb9?action=share&source=collection_link&creator=40433249"
+	},
+	"item": [
+		{
+			"name": "createLocation",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNzIzMzM1OCwiZXhwIjo4NjQwMDE3MzcyMzMzNTh9.t8TYn9zrULEaRUr6cUG6wbOEKNAlN_qWsMUXUUdWWP0",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"country\": \"fingstan\",\r\n  \"staate\": \"ofviolence\",\r\n  \"adress\": \"maxhausenerbrückenstrass 35\",\r\n  \"plz\": \"22853\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://localhost:8443/private/location",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"private",
+						"location"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Debug getAllLocations",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNjk3MDcxMiwiZXhwIjo4NjQwMDE3MzY5NzA3MTJ9.UydUl8qetzJGXdrch89oMtz6gYqa5dChOm8LVuOcF14",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/location/DEBUG",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"location",
+						"DEBUG"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get Location by ID",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IkRvZSIsImlhdCI6MTczNjc4ODY5OCwiZXhwIjoxNzM2ODc1MDk4fQ.ewuFSaSAysgBg51CAwHzowvkdJc-AeYiaFknWeKXQNg",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://localhost:8443/public/location/3",
+					"protocol": "https",
+					"host": [
+						"localhost"
+					],
+					"port": "8443",
+					"path": [
+						"public",
+						"location",
+						"3"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
