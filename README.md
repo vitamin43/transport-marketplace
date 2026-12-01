@@ -1,41 +1,57 @@
 # Cargonaut
 
-Hochschulprojekt aus dem Modul **Konzepte moderner Softwareentwicklung** an der Technischen Hochschule Mittelhessen. Cargonaut ist eine Full-Stack-Webanwendung für Transportangebote und -anfragen mit Nutzerverwaltung, Nachrichten und Bewertungen. Das Projekt wurde **im Team** entwickelt. Dieses Repository dient als Einblick in die eingesetzten Technologien, die Softwarestruktur und die Testprozesse.
+Full-Stack-Webanwendung zur Vermittlung von Transportangeboten und -anfragen. Entwickelt als Hochschulprojekt im Team.
 
-## Technologien
+## Tech-Stack
 
-| Backend | Frontend | Qualitätssicherung |
-|---|---|---|
-| Java 21, Spring Boot 3.3, Spring Security, H2, Maven | React, TypeScript, Vite, Bootstrap | JUnit 5, Spring Boot Test, MockMvc, Mockito, Postman, GitLab CI/CD |
+| Bereich | Technologien |
+|---|---|
+| Backend | Java 21, Spring Boot, Spring Security, Maven |
+| Frontend | React, TypeScript, Vite, Bootstrap |
+| Datenbank | H2 |
+| Testing | JUnit 5, Mockito, MockMvc, Postman |
+| CI/CD | GitLab CI, GitHub Actions |
+
+## Testing & CI/CD
+
+Im Projekt wurden automatisierte Backend-Tests und manuelle API-Tests eingesetzt.
+
+- **JUnit & MockMvc:** Automatisierte Tests für Registrierung und Eingabevalidierung
+- **Mockito:** Simulation von Abhängigkeiten innerhalb der Tests
+- **Postman:** Manuelle Überprüfung der REST-API
+- **GitLab CI:** Automatisierter Backend-Build und Testlauf
+- **GitHub Actions:** Automatisierte Ausführung von Build und Tests bei Pushes und Pull Requests
+
+**Technische Einblicke:**
+
+- [Backend-Tests](backend/cargonaut/src/test/)
+- [Teststrategie](backend/cargonaut/Artefakte/Teststrategie.md)
+- [GitLab-CI-Konfiguration](backend/.gitlab-ci.yml)
+- [GitHub-Actions-Workflow](.github/workflows/backend-ci.yml)
 
 ## Projektstruktur
 
-- `backend/cargonaut/` – Spring-Boot-Anwendung und automatisierte Tests
-- `backend/cargonaut/src/test/` – JUnit-/Spring-Boot-Tests
-- `backend/cargonaut/Artefakte/Teststrategie.md` – ursprüngliche Teststrategie
-- `backend/cargonaut/Artefakte/Postman API request collections/` – manuelle API-Testfälle
-- `backend/.gitlab-ci.yml` – ursprüngliche GitLab-CI-Konfiguration
-- `.github/workflows/backend-ci.yml` – ergänzter GitHub-Actions-Workflow
-- `frontend/` – React-Anwendung
+```text
+backend/
+  cargonaut/       Spring-Boot-Anwendung
+frontend/          React-Anwendung
+.github/workflows/ CI-Konfiguration
+```
 
-## Tests und Continuous Integration
+## Lokal ausführen
 
-Im Backend liegen automatisierte Registrierungstests mit **JUnit, Spring Boot Test, MockMvc und Mockito** sowie ein Anwendungskontext-Test. Weitere API-Anfragen wurden im Projekt mit **Postman** geprüft; die ursprüngliche Teststrategie dokumentiert die Aufteilung zwischen automatisierten und manuellen Tests.
+**Backend**
 
-Die vorhandene **GitLab-CI-Konfiguration** zeigt den ursprünglichen automatisierten Maven-Build und Testlauf. Für die öffentliche Präsentation wurde ergänzend eine **GitHub Action** erstellt, die bei Pushes und Pull Requests mit Java 21 `mvn clean verify` ausführt. Die GitHub Action ist eine Ergänzung für dieses Repository, nicht Teil des ursprünglichen Hochschulprojekts.
-
-### Backend lokal bauen und testen
-
-Voraussetzung: Java 21 und Maven.
+Voraussetzungen: Java 21 und Maven.
 
 ```bash
 cd backend/cargonaut
 mvn clean verify
 ```
 
-### Frontend starten
+**Frontend**
 
-Voraussetzung: Node.js und npm.
+Voraussetzungen: Node.js und npm.
 
 ```bash
 cd frontend
@@ -43,4 +59,4 @@ npm ci
 npm run dev
 ```
 
-Die Anwendung wurde ursprünglich mit lokaler TLS-Konfiguration betrieben. Für die öffentliche Version sind die privaten Zertifikate und lokalen Daten entfernt; die Vite-Entwicklungsumgebung startet ohne HTTPS. Für eine vollständig integrierte lokale Nutzung können weitere Konfigurationsanpassungen erforderlich sein.
+**Hinweis:** Die ursprünglichen lokalen Zertifikate und Datenbankdateien sind nicht Bestandteil des öffentlichen Repositories. Für den vollständig integrierten Betrieb können zusätzliche lokale Konfigurationen erforderlich sein.
