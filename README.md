@@ -1,57 +1,50 @@
 # Transport Marketplace – Full-Stack Web Application
 
-Full-Stack-Webanwendung zur Vermittlung von Transportangeboten und -anfragen. Entwickelt als Hochschulprojekt im Team.
+A full-stack platform for posting transport offers and requests, with user accounts, messaging, and ratings. Developed as a team university project.
 
-## Tech-Stack
+## Tech Stack
 
-| Bereich | Technologien |
-|---|---|
+| Area | Technologies |
+| --- | --- |
 | Backend | Java 21, Spring Boot, Spring Security, Maven |
 | Frontend | React, TypeScript, Vite, Bootstrap |
-| Datenbank | H2 |
-| Testing | JUnit 5, Mockito, MockMvc, Postman |
+| Database | H2 |
+| Testing | JUnit 5, Spring Boot Test, MockMvc, Mockito, Postman |
 | CI/CD | GitLab CI, GitHub Actions |
 
 ## Testing & CI/CD
 
-Im Projekt wurden automatisierte Backend-Tests und manuelle API-Tests eingesetzt.
+- **JUnit & MockMvc:** Automated tests for user registration and input validation.
+- **Mockito:** Mocked dependencies in backend tests.
+- **Postman:** Manual REST API testing.
+- **GitLab CI:** Backend build and test automation in the original project.
+- **GitHub Actions:** Automated backend build and tests on pushes and pull requests.
 
-- **JUnit & MockMvc:** Automatisierte Tests für Registrierung und Eingabevalidierung
-- **Mockito:** Simulation von Abhängigkeiten innerhalb der Tests
-- **Postman:** Manuelle Überprüfung der REST-API
-- **GitLab CI:** Automatisierter Backend-Build und Testlauf
-- **GitHub Actions:** Automatisierte Ausführung von Build und Tests bei Pushes und Pull Requests
+**Explore the implementation:**
 
-**Technische Einblicke:**
+- [Backend tests](backend/cargonaut/src/test/)
+- [Test strategy](backend/cargonaut/Artefakte/Teststrategie.md)
+- [Original GitLab CI configuration](backend/.gitlab-ci.yml)
+- [GitHub Actions workflow](.github/workflows/backend-ci.yml)
 
-- [Backend-Tests](backend/cargonaut/src/test/)
-- [Teststrategie](backend/cargonaut/Artefakte/Teststrategie.md)
-- [GitLab-CI-Konfiguration](backend/.gitlab-ci.yml)
-- [GitHub-Actions-Workflow](.github/workflows/backend-ci.yml)
-
-## Projektstruktur
+## Project Structure
 
 ```text
-backend/
-  cargonaut/       Spring-Boot-Anwendung
-frontend/          React-Anwendung
-.github/workflows/ CI-Konfiguration
+backend/cargonaut/   Spring Boot application and tests
+frontend/            React application
+.github/workflows/   GitHub Actions configuration
 ```
 
-## Lokal ausführen
+## Build and Run Locally
 
-**Backend**
-
-Voraussetzungen: Java 21 und Maven.
+**Backend:** Requires Java 21 and Maven.
 
 ```bash
 cd backend/cargonaut
 mvn clean verify
 ```
 
-**Frontend**
-
-Voraussetzungen: Node.js und npm.
+**Frontend:** Requires Node.js and npm.
 
 ```bash
 cd frontend
@@ -59,4 +52,4 @@ npm ci
 npm run dev
 ```
 
-**Hinweis:** Die ursprünglichen lokalen Zertifikate und Datenbankdateien sind nicht Bestandteil des öffentlichen Repositories. Für den vollständig integrierten Betrieb können zusätzliche lokale Konfigurationen erforderlich sein.
+**Note:** Local certificates, database files, and uploaded profile images are excluded from this public repository. Running the full application locally may require additional configuration.
