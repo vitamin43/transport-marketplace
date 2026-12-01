@@ -1,4 +1,4 @@
-# Cargonaut
+# Transport Marketplace – Full-Stack Web Application
 
 Full-Stack-Webanwendung zur Vermittlung von Transportangeboten und -anfragen. Entwickelt als Hochschulprojekt im Team.
 
